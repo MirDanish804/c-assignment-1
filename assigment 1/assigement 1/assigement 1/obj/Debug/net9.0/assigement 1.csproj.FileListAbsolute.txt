@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\bin\Debug\net9.0\assigement 1.exe
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\bin\Debug\net9.0\assigement 1.deps.json
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\bin\Debug\net9.0\assigement 1.runtimeconfig.json
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\bin\Debug\net9.0\assigement 1.dll
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\bin\Debug\net9.0\assigement 1.pdb
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.dll
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\refint\assigement 1.dll
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.pdb
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\assigement 1.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\assigment 1\assigement 1\assigement 1\obj\Debug\net9.0\ref\assigement 1.dll
